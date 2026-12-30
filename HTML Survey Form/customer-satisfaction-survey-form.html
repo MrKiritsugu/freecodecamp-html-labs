@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Customer Satisfaction Survey Form</h1>
+    <p id="description">Thank you for taking the time to help us improve our service</p>
+    <form id="survey-form">
+      <label id="name-label">Name:</label>
+      <input required id="name" type="text" placeholder="Name Surname"><br>
+      <label id="email-label">Email:</label>
+      <input required id="email" type="email" placeholder="email@mail.com"><br>
+      <label id="number-label">Age:</label>
+      <input required id="number" type="number" min="15" max="80" placeholder="24"><br>
+
+      <p>Which option best describes how often you shop with us?</p>
+      <select id="dropdown">
+        <option>First time</option>
+        <option>Weekly</option>
+        <option>Monthly</option>
+        <option>Occasionally</option>
+        <option>Prefer not to say</option>
+      </select><br>
+
+      <p>Would you recommend our store/service to a friend?</p>
+      <label for="recommend-definitely">
+        <input id="recommend-definitely" type="radio" name="recommend" value="definitely">
+        Definitely
+      </label>
+
+      <label for="recommend-maybe">
+        <input id="recommend-maybe" type="radio" name="recommend" value="maybe">
+        Maybe
+      </label>
+
+      <label for="recommend-not-sure">
+        <input id="recommend-not-sure" type="radio" name="recommend" value="not-sure">
+        Not sure
+      </label><br>
+
+      <p>What would you like to see improved? (Check all that apply)</p>
+      <label for="improve-variety">
+        <input id="improve-variety" type="checkbox" value="product-variety">
+        Product Variety
+      </label>
+
+      <label for="improve-shipping">
+        <input id="improve-shipping" type="checkbox" value="shipping-speed">
+        Shipping Speed
+      </label>
+
+      <label for="improve-packaging">
+        <input id="improve-packaging" type="checkbox" value="packaging">
+        Packaging
+      </label>
+
+      <label for="improve-support">
+        <input id="improve-support" type="checkbox" value="customer-service">
+        Customer Service
+      </label><br>
+
+      <label for="comments">Any comments or suggestions?</label><br>
+      <textarea id="comments" name="comments" placeholder="Enter your comment here..."></textarea><br>
+
+      <button id="submit" type="submit">Submit</button>
+    </form>
+  </body>
+</html>
